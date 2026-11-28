@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101c3a">
+<title>SPECTRA GPT AI</title>
+<link rel="manifest" href="manifest.json">
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(145deg, #101c3a, #243e70);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 24px;
+}
+.card {
+  max-width: 440px;
+  width: 100%;
+  padding: 38px 25px;
+  border: 1px solid #ffffff35;
+  border-radius: 22px;
+  background: #ffffff12;
+}
+h1 { font-size: 28px; }
+p { line-height: 1.6; color: #e0e7f5; }
+a {
+  display: block;
+  margin-top: 25px;
+  padding: 16px;
+  border-radius: 12px;
+  background: #e6b84c;
+  color: #101c3a;
+  font-weight: bold;
+  text-decoration: none;
+}
+</style>
+</head>
+<body>
+<div class="card">
+<h1>SPECTRA GPT AI</h1>
+<p>Smart Competition Platform</p>
+<p>Satu platform kompetisi digital untuk peserta, panitia, dan penyelenggara.</p>
+<a href="https://script.google.com/macros/s/AKfycbyqXX-kNpFDYzRyYrx3YQ1YufxjWoS18DaDPRK3lCkT5yHMPD5r9ZG2f_ScahxzT3Iu/exec">
+BUKA SPECTRA GPT AI
+</a>
+</div>
+</body>
+</html>
