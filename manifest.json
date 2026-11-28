@@ -1,0 +1,12 @@
+{
+  "name": "SPECTRA GPT AI",
+  "short_name": "SPECTRA",
+  "description": "Smart Competition Platform",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#101c3a",
+  "theme_color": "#101c3a",
+  "icons": []
+}
